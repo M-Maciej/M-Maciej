@@ -1347,6 +1347,144 @@ def render_systems_svg(snap: dict[str, Any]) -> str:
 '''
 
 
+def render_readme_md(snap: dict[str, Any]) -> str:
+    """Render README.md with rich SVG alt attributes + plain-text Verified Specs & Telemetry."""
+    m = snap["metrics"]
+    hm = snap["heatmap"]
+    size_gb = float(snap["total_size_gb"])
+    languages: dict[str, int] = snap["languages"]
+
+    events_str = fmt_int(m["all_time_events"])
+    repos_str = fmt_int(m["repos_total"])
+    repos_priv_str = fmt_int(m["repos_private"])
+    repos_arch_str = fmt_int(m["repos_archived"])
+    prs_str = fmt_int(m["prs_total"])
+    prs_merged_str = fmt_int(m["prs_merged"])
+    prs_pct = int(round((m["prs_merged"] / m["prs_total"]) * 100)) if m["prs_total"] else 0
+    pushes_str = fmt_int(m["pushes_total"])
+    contrib_str = fmt_int(m["contributors_total"])
+    comments_str = fmt_int(m["comments_total"])
+    comments_pr_str = fmt_int(m["comments_pr"])
+    comments_issue_str = fmt_int(m["comments_issue"])
+    issues_str = fmt_int(m["issues_total"])
+    issues_closed_str = fmt_int(m["issues_closed"])
+    issues_pct = int(round((m["issues_closed"] / m["issues_total"]) * 100)) if m["issues_total"] else 0
+    tags_str = fmt_int(m["tags_total"])
+    events_30d_str = fmt_int(hm["events_30d"])
+    peak_day_str = fmt_int(hm["peak_day_events"])
+    active_days_str = fmt_int(hm["active_days"])
+    latest_date = hm["latest_event_date"]
+    first_ym = hm["first_event_date"][:7]
+
+    lang_total = sum(languages.values()) or 1
+    lang_summary_alt = ", ".join(
+        f"{lang} {cnt} ({(cnt / lang_total) * 100:.1f}%)"
+        for lang, cnt in list(languages.items())[:6]
+    )
+    lang_summary_md = " · ".join(
+        f"**{lang}** {cnt} ({(cnt / lang_total) * 100:.1f}%)"
+        for lang, cnt in list(languages.items())[:6]
+    )
+
+    hero_alt = (
+        f"Maciej Mionskowski — AI Systems Operator, Agent Harness &amp; Distributed Infrastructure Architect, "
+        f"Math PhD Candidate (Szczecin, Poland · 100% Remote PL/EU/Global, Any Timezone) · "
+        f"{events_str} live private forge events across {repos_str} repos ({size_gb:.2f} GB) · "
+        f"150B+ tokens orchestrated · 10-15 server Nomad/Consul/Vault/Patroni HA cluster · gitea.shadowrend.com"
+    )
+    cta_alt = (
+        f"Open Full Interactive Live Telemetry -&gt; gitea.shadowrend.com — "
+        f"{events_str} canonical events, {repos_str} private repos ({size_gb:.2f} GB), "
+        f"{prs_str} PRs ({prs_merged_str} merged), {pushes_str} pushes, live 26-week heatmap"
+    )
+    telemetry_alt = (
+        f"Live Private Gitea Telemetry (gitea.shadowrend.com, latest event {latest_date}): "
+        f"{events_str} canonical events, {repos_str} private repos ({size_gb:.2f} GB), "
+        f"{prs_str} PRs ({prs_merged_str} merged), {pushes_str} git pushes, {comments_str} review comments, "
+        f"{issues_str} issues ({issues_closed_str} closed), {tags_str} tags, {contrib_str} human/agent contributors, "
+        f"{events_30d_str} events/30d, peak {peak_day_str}/day; languages: {lang_summary_alt}; "
+        f"150B+ tokens orchestrated (up to 80 parallel agents); 10-15 server Nomad/Consul/Vault/Patroni HA cluster"
+    )
+    systems_alt = (
+        f"Verified Public Proof Points: gitea.shadowrend.com Live Private Forge Telemetry ({events_str} events, {repos_str} repos), "
+        f"codalume.com Portfolio &amp; Incident Post-Mortems, waidrn.com Live Rust+PostgreSQL Product v5.4, "
+        f"IJNT 2026 Peer-Reviewed Paper DOI 10.1142/S1793042126500909 (completed without AI), "
+        f"CodeWhale OSS Merged PRs #4928 &amp; #5591, QuantaBull FZCO Quantitative Research Contract &amp; OOS Risk Harness"
+    )
+
+    return f'''<div align="center">
+
+<a href="https://gitea.shadowrend.com" title="Open Live Private Forge Telemetry on gitea.shadowrend.com">
+  <img src="./assets/hero.svg" alt="{hero_alt}" width="100%" />
+</a>
+
+<br/>
+
+<a href="https://gitea.shadowrend.com" title="Open Full Interactive Live Telemetry -> gitea.shadowrend.com">
+  <img src="./assets/cta.svg" alt="{cta_alt}" width="100%" />
+</a>
+
+<br/>
+
+<a href="https://gitea.shadowrend.com" title="Inspect Live Private Gitea Telemetry & Contribution Heatmap">
+  <img src="./assets/telemetry.svg" alt="{telemetry_alt}" width="100%" />
+</a>
+
+<br/>
+
+<a href="https://codalume.com" title="Explore Architecture Dossiers, Live Systems & Published Post-Mortems on codalume.com">
+  <img src="./assets/systems.svg" alt="{systems_alt}" width="100%" />
+</a>
+
+</div>
+
+---
+
+## Verified Specs & Telemetry
+
+> **Maciej Mionskowski** — AI Systems Operator · Agent Harness & Distributed Infrastructure Architect · Math PhD Candidate (University of Szczecin)  
+> **Location & Availability:** Szczecin, Poland · **100% Remote (PL / EU / Global · Any Timezone)**  
+> **Live Interactive Dashboard:** [gitea.shadowrend.com](https://gitea.shadowrend.com) · **Portfolio & Post-Mortems:** [codalume.com](https://codalume.com) · **Live Product:** [waidrn.com](https://waidrn.com)
+
+| Metric | Live Aggregate Value | Breakdown / Scope |
+| :--- | :--- | :--- |
+| **Canonical Forge Events** | **`{events_str}`** | Since `{first_ym}` · latest event `{latest_date}` · `{events_30d_str}` in last 30d · peak `{peak_day_str}`/day (`{active_days_str}` active days) |
+| **Private Repositories & Size** | **`{repos_str}` repos · `{size_gb:.2f} GB`** | `{repos_priv_str}` private (`{repos_arch_str}` archived) · zero private repo names or source code exposed |
+| **Pull Requests & Reviews** | **`{prs_str}` PRs · `{comments_str}` comments** | `{prs_merged_str}` merged (`{prs_pct}%`) · `{comments_pr_str}` PR + `{comments_issue_str}` issue comments · AI review council & CI gated |
+| **Git Pushes, Issues & Tags** | **`{pushes_str}` pushes · `{issues_str}` issues · `{tags_str}` tags** | All branches · `{contrib_str}` human/agent contributors · `{issues_closed_str}` issues closed (`{issues_pct}%`) |
+| **Primary Language Mix** | {lang_summary_md} | Aggregate repository primary-language counts across `{repos_str}` private repositories |
+| **AI Fleet & Harness Scale** | **`150B+` tokens orchestrated** | Fleets of up to `80` parallel agents across `6` projects · deterministic compiler/test-oracle CI gates & supervision protocols |
+| **Production HA Infrastructure** | **`10–15` bare-metal & VPS servers** | HashiCorp **Nomad**, **Consul**, **Vault HA** (3-voter Raft quorum, PKI/mTLS), **6 Patroni PostgreSQL** HA clusters, Traefik, WireGuard/NetBird, Borg encrypted backups, Prometheus/Grafana |
+
+### Verified Public Proof Points
+
+- **Live Private Forge Telemetry ([gitea.shadowrend.com](https://gitea.shadowrend.com)):** Patched Gitea v28.4.0 streaming canonical aggregate event counts and a 26-week contribution heatmap across `{repos_str}` private repositories (`{size_gb:.2f} GB`) with zero private repository names exposed.
+- **Portfolio, Dossiers & Incident Post-Mortems ([codalume.com](https://codalume.com)):** Documented operating record spanning 2,000+ numbered architectural decisions with explicit rejected alternatives, 44 RFCs, threat models, and published incident post-mortems.
+- **Live Public Product ([waidrn.com](https://waidrn.com)):** *Waidrn* (v5.4) — live public wish-pooling and patronage platform built in server-rendered **Rust + PostgreSQL**, deployed via blue/green Nomad jobs with strict CSP/CSRF security posture.
+- **Peer-Reviewed Mathematics — Completed Without AI ([DOI `10.1142/S1793042126500909`](https://doi.org/10.1142/S1793042126500909)):** T. Jędrzejak, M. Mionskowski, *"Polynomial Pell equations with D(x) = x⁶ + ax² + b"*, *International Journal of Number Theory* (2026) — independent mathematical research completed entirely without AI assistance; Math PhD Candidate at the University of Szczecin (M.Sc. with distinction, GPA 4.992/5).
+- **Quantitative Research & OOS Risk Harness:** Quantitative Mathematics Researcher contract at **QuantaBull FZCO** (03.2026–07.2026, Dubai / remote) auditing mathematical execution/pricing frameworks, plus an audited out-of-sample risk evaluation harness (121.9M multiple-testing deflation trials, multi-era holdout qualification across 1x/2x/3x transaction costs, drop-not-tune kill-gates with SHA-256 append-only audit register).
+- **Open-Source Contributions (CodeWhale & Arch Linux):** Upstream contributor to the **CodeWhale** AI agent harness with 2 merged PRs ([`#4928`](https://github.com/codewhale-hq/Codewhale/pull/4928) TUI thinking-expansion setting, [`#5591`](https://github.com/codewhale-hq/Codewhale/pull/5591) goal-continuation cadence fix), 12 upstream issues filed, and the proposed supervised-operation lifecycle stack (lifecycle outbox, `/relaunch`, control socket); author of the `hyprland-screenshot` Arch Linux AUR package.
+- **Hands-On Stack:** `Rust` · `Python` · `C/C++` · `SQL (PostgreSQL)` · `Bash / Arch Linux` · `Docker` · `HashiCorp Nomad / Consul / Vault HA` · `Patroni` · `Redis` · `Traefik` · `Terraform` · `Ansible` · `Prometheus & Grafana` · `WireGuard / NetBird` · `MCP & Deterministic CI Oracles`.
+
+<div align="center">
+
+**Direct Links:**
+[Live Telemetry (`gitea.shadowrend.com`)](https://gitea.shadowrend.com) ·
+[Portfolio (`codalume.com`)](https://codalume.com) ·
+[Live Product (`waidrn.com`)](https://waidrn.com) ·
+[IJNT 2026 Paper (`DOI`)](https://doi.org/10.1142/S1793042126500909) ·
+[CodeWhale PR `#4928`](https://github.com/codewhale-hq/Codewhale/pull/4928) ·
+[CodeWhale PR `#5591`](https://github.com/codewhale-hq/Codewhale/pull/5591) ·
+[LinkedIn](https://linkedin.com/in/maciej-mionskowski)
+
+<sub>
+Auto-synced daily from <a href="https://gitea.shadowrend.com">gitea.shadowrend.com</a> (aggregates only — zero private repository names, commit messages, or source code exposed). The IJNT 2026 publication is independent mathematical research completed without AI.
+</sub>
+
+</div>
+'''
+
+
 def canonical_fingerprint(snap: dict[str, Any]) -> str:
     """Stable hashable representation of all live numbers/heatmap so idle days cause zero diff."""
     core = {
@@ -1412,11 +1550,12 @@ def main(argv: list[str] | None = None) -> int:
         "heatmap": heatmap,
     }
 
-    # Skip regeneration if nothing changed and all SVGs exist
+    # Skip regeneration if nothing changed and all SVGs + README exist
+    readme_path = repo_root / "README.md"
     svgs_exist = all(
         (args.out_dir / name).is_file()
         for name in ("hero.svg", "cta.svg", "telemetry.svg", "systems.svg")
-    )
+    ) and readme_path.is_file()
     if (
         not args.force
         and prev_snap is not None
@@ -1435,14 +1574,13 @@ def main(argv: list[str] | None = None) -> int:
         "telemetry.svg": render_telemetry_svg(snap),
         "systems.svg": render_systems_svg(snap),
     }
+    readme_md = render_readme_md(snap)
     snap_json = json.dumps(snap, indent=2, sort_keys=True) + "\n"
 
     # Fail-closed privacy & policy guard BEFORE touching disk
     guard_payload = dict(rendered)
     guard_payload["telemetry_snapshot.json"] = snap_json
-    readme_path = repo_root / "README.md"
-    if readme_path.is_file():
-        guard_payload["README.md"] = readme_path.read_text(encoding="utf-8")
+    guard_payload["README.md"] = readme_md
     assert_no_exposure(guard_payload, private_repo_names)
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -1450,10 +1588,11 @@ def main(argv: list[str] | None = None) -> int:
 
     for filename, svg_content in rendered.items():
         (args.out_dir / filename).write_text(svg_content, encoding="utf-8")
+    readme_path.write_text(readme_md, encoding="utf-8")
     args.snapshot.write_text(snap_json, encoding="utf-8")
 
     print(
-        f"Generated 4 SVGs + aggregate snapshot ({fmt_int(metrics['all_time_events'])} events, "
+        f"Generated 4 SVGs + README.md + aggregate snapshot ({fmt_int(metrics['all_time_events'])} events, "
         f"{fmt_int(metrics['repos_total'])} repos, {size_gb:.2f} GB, "
         f"privacy guard checked {len(private_repo_names)} private repo names)."
     )

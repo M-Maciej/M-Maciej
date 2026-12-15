@@ -15,8 +15,8 @@ cd "${REPO_DIR}"
 # 1. Regenerate SVGs & aggregate snapshot ONLY if live metrics/heatmap changed
 python3 "${REPO_DIR}/scripts/generate_profile.py"
 
-# 2. Check for tracked/untracked changes in generated telemetry assets
-if [[ -z "$(git status --porcelain assets/ data/)" ]]; then
+# 2. Check for tracked/untracked changes in generated telemetry assets & README
+if [[ -z "$(git status --porcelain assets/ data/ README.md)" ]]; then
   echo "github-profile-sync: no telemetry changes to commit or push."
   exit 0
 fi
@@ -31,7 +31,7 @@ print(f"{m['all_time_events']:,} events, {m['repos_total']:,} repos, {snap['tota
 PY
 )"
 
-git add assets/hero.svg assets/cta.svg assets/telemetry.svg assets/systems.svg data/telemetry_snapshot.json
+git add assets/hero.svg assets/cta.svg assets/telemetry.svg assets/systems.svg data/telemetry_snapshot.json README.md
 git commit -m "chore(telemetry): sync live forge stats (${COMMIT_SUMMARY})"
 
 # 4. Push via ephemeral GIT_ASKPASS pulling Vault PAT into memory only (zero token on disk)
