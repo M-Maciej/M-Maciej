@@ -749,7 +749,7 @@ def render_hero_svg(snap: dict[str, Any]) -> str:
     <text x="666" y="172" fill="#e4f0ff">CI Oracles · Review Councils</text>
 
     <text x="626" y="189" font-weight="700" fill="#38e8ff">paper</text>
-    <text x="666" y="189" fill="#e4f0ff">IJNT 2026 (unassisted math)</text>
+    <text x="666" y="189" fill="#e4f0ff">IJNT 2026 (number theory)</text>
 
     <text x="626" y="206" font-weight="700" fill="#38e8ff">live</text>
     <text x="666" y="206" font-weight="700" fill="#34f5c5">gitea.shadowrend.com ↗</text>
@@ -1227,12 +1227,12 @@ def render_systems_svg(snap: dict[str, Any]) -> str:
         },
         {
             "title": "IJNT 2026 Published Paper",
-            "badge": "OWN WORK · NO AI",
-            "badge_w": 116,
+            "badge": "PEER-REVIEWED",
+            "badge_w": 106,
             "accent": "#c084fc",
             "sub": "doi.org/10.1142/S1793042126500909 ↗",
             "line1": "T. Jędrzejak, M. Mionskowski — Polynomial Pell equations",
-            "line2": "with D(x) = x⁶ + ax² + b. Completed without AI.",
+            "line2": "with D(x) = x⁶ + ax² + b (Int. J. Number Theory, 2026).",
             "tags": "Int. J. Number Theory · May 2026 · Math PhD",
         },
         {
@@ -1408,7 +1408,7 @@ def render_readme_md(snap: dict[str, Any]) -> str:
     systems_alt = (
         f"Verified Public Proof Points: gitea.shadowrend.com Live Private Forge Telemetry ({events_str} events, {repos_str} repos), "
         f"codalume.com Portfolio &amp; Incident Post-Mortems, waidrn.com Live Rust+PostgreSQL Product v5.4, "
-        f"IJNT 2026 Peer-Reviewed Paper DOI 10.1142/S1793042126500909 (completed without AI), "
+        f"IJNT 2026 Peer-Reviewed Paper DOI 10.1142/S1793042126500909, "
         f"CodeWhale OSS Merged PRs #4928 &amp; #5591, QuantaBull FZCO Quantitative Research Contract &amp; OOS Risk Harness"
     )
 
@@ -1461,7 +1461,7 @@ def render_readme_md(snap: dict[str, Any]) -> str:
 - **Live Private Forge Telemetry ([gitea.shadowrend.com](https://gitea.shadowrend.com)):** Patched Gitea v28.4.0 streaming canonical aggregate event counts and a 26-week contribution heatmap across `{repos_str}` private repositories (`{size_gb:.2f} GB`) with zero private repository names exposed.
 - **Portfolio, Dossiers & Incident Post-Mortems ([codalume.com](https://codalume.com)):** Documented operating record spanning 2,000+ numbered architectural decisions with explicit rejected alternatives, 44 RFCs, threat models, and published incident post-mortems.
 - **Live Public Product ([waidrn.com](https://waidrn.com)):** *Waidrn* (v5.4) — live public wish-pooling and patronage platform built in server-rendered **Rust + PostgreSQL**, deployed via blue/green Nomad jobs with strict CSP/CSRF security posture.
-- **Peer-Reviewed Mathematics — Completed Without AI ([DOI `10.1142/S1793042126500909`](https://doi.org/10.1142/S1793042126500909)):** T. Jędrzejak, M. Mionskowski, *"Polynomial Pell equations with D(x) = x⁶ + ax² + b"*, *International Journal of Number Theory* (2026) — independent mathematical research completed entirely without AI assistance; Math PhD Candidate at the University of Szczecin (M.Sc. with distinction, GPA 4.992/5).
+- **Peer-Reviewed Mathematics ([DOI `10.1142/S1793042126500909`](https://doi.org/10.1142/S1793042126500909)):** T. Jędrzejak, M. Mionskowski, *"Polynomial Pell equations with D(x) = x⁶ + ax² + b"*, *International Journal of Number Theory* (2026); Math PhD Candidate at the University of Szczecin (M.Sc. with distinction, GPA 4.992/5).
 - **Quantitative Research & OOS Risk Harness:** Quantitative Mathematics Researcher contract at **QuantaBull FZCO** (03.2026–07.2026, Dubai / remote) auditing mathematical execution/pricing frameworks, plus an audited out-of-sample risk evaluation harness (121.9M multiple-testing deflation trials, multi-era holdout qualification across 1x/2x/3x transaction costs, drop-not-tune kill-gates with SHA-256 append-only audit register).
 - **Open-Source Contributions (CodeWhale & Arch Linux):** Upstream contributor to the **CodeWhale** AI agent harness with 2 merged PRs ([`#4928`](https://github.com/codewhale-hq/Codewhale/pull/4928) TUI thinking-expansion setting, [`#5591`](https://github.com/codewhale-hq/Codewhale/pull/5591) goal-continuation cadence fix), 12 upstream issues filed, and the proposed supervised-operation lifecycle stack (lifecycle outbox, `/relaunch`, control socket); author of the `hyprland-screenshot` Arch Linux AUR package.
 - **Hands-On Stack:** `Rust` · `Python` · `C/C++` · `SQL (PostgreSQL)` · `Bash / Arch Linux` · `Docker` · `HashiCorp Nomad / Consul / Vault HA` · `Patroni` · `Redis` · `Traefik` · `Terraform` · `Ansible` · `Prometheus & Grafana` · `WireGuard / NetBird` · `MCP & Deterministic CI Oracles`.
@@ -1478,7 +1478,7 @@ def render_readme_md(snap: dict[str, Any]) -> str:
 [LinkedIn](https://linkedin.com/in/maciej-mionskowski)
 
 <sub>
-Auto-synced daily from <a href="https://gitea.shadowrend.com">gitea.shadowrend.com</a> (aggregates only — zero private repository names, commit messages, or source code exposed). The IJNT 2026 publication is independent mathematical research completed without AI.
+Auto-synced daily from <a href="https://gitea.shadowrend.com">gitea.shadowrend.com</a> (aggregates only — zero private repository names, commit messages, or source code exposed).
 </sub>
 
 </div>

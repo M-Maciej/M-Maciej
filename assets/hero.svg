@@ -177,7 +177,7 @@
     <text x="666" y="121" fill="#e4f0ff">up to 80 agents · 150B+ tok</text>
 
     <text x="626" y="138" font-weight="700" fill="#38e8ff">forge</text>
-    <text x="666" y="138" fill="#e4f0ff">186 priv repos · 36,158 ev</text>
+    <text x="666" y="138" fill="#e4f0ff">186 priv repos · 36,165 ev</text>
 
     <text x="626" y="155" font-weight="700" fill="#38e8ff">infra</text>
     <text x="666" y="155" fill="#e4f0ff">10–15 servers · Nomad/Vault</text>
@@ -186,7 +186,7 @@
     <text x="666" y="172" fill="#e4f0ff">CI Oracles · Review Councils</text>
 
     <text x="626" y="189" font-weight="700" fill="#38e8ff">paper</text>
-    <text x="666" y="189" fill="#e4f0ff">IJNT 2026 (unassisted math)</text>
+    <text x="666" y="189" fill="#e4f0ff">IJNT 2026 (number theory)</text>
 
     <text x="626" y="206" font-weight="700" fill="#38e8ff">live</text>
     <text x="666" y="206" font-weight="700" fill="#34f5c5">gitea.shadowrend.com ↗</text>
