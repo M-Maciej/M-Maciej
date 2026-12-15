@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 296" width="920" height="296" role="img" aria-label="Maciej Mionskowski — AI Systems Operator, Agent Harness and Distributed Infrastructure Architect, Math PhD Candidate">
+  <title>Maciej Mionskowski — AI Systems Operator &amp; Distributed Infrastructure Architect</title>
+  <defs>
+    <linearGradient id="h-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="48%" stop-color="#34f5c5"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="h-sec-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="h-ws-active" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="100%" stop-color="#34f5c5"/>
+    </linearGradient>
+    <linearGradient id="h-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#eaf6ff"/>
+      <stop offset="100%" stop-color="#9beeff"/>
+    </linearGradient>
+    <linearGradient id="h-scan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38e8ff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#34f5c5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="h-glow-tl" cx="16%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h-glow-tr" cx="85%" cy="20%" r="46%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h-glow-bm" cx="48%" cy="94%" r="42%">
+      <stop offset="0%" stop-color="#34f5c5" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="h-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#7dd3fc" opacity="0.12"/>
+    </pattern>
+    <clipPath id="h-clip">
+      <rect x="2" y="2" width="916" height="292" rx="16"/>
+    </clipPath>
+    <filter id="h-mint-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="h-arch-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .live-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: livePulse 2.4s ease-in-out infinite;
+    }
+    .live-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ringExpand 2.4s ease-out infinite;
+    }
+    .border-glow {
+      animation: borderBreath 4.8s ease-in-out infinite;
+    }
+    .scanline {
+      animation: scanSweep 7.5s linear infinite;
+    }
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(0.84); }
+    }
+    @keyframes ringExpand {
+      0% { opacity: 0.72; transform: scale(0.8); }
+      80%, 100% { opacity: 0; transform: scale(2.35); }
+    }
+    @keyframes borderBreath {
+      0%, 100% { opacity: 0.32; }
+      50% { opacity: 0.78; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(1040px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot, .live-ring, .border-glow, .scanline { animation: none !important; }
+    }
+  </style>
+
+  <!-- Base canvas & glassmorphic lighting -->
+  <g clip-path="url(#h-clip)">
+    <rect x="2" y="2" width="916" height="292" fill="#060913"/>
+    <rect x="2" y="2" width="916" height="292" fill="url(#h-glow-tl)"/>
+    <rect x="2" y="2" width="916" height="292" fill="url(#h-glow-tr)"/>
+    <rect x="2" y="2" width="916" height="292" fill="url(#h-glow-bm)"/>
+    <rect x="2" y="2" width="916" height="292" fill="url(#h-dots)"/>
+    <rect class="scanline" x="0" y="2" width="240" height="292" fill="url(#h-scan)"/>
+  </g>
+
+  <!-- Outer neon gradient border -->
+  <rect class="border-glow" x="2" y="2" width="916" height="292" rx="16" fill="none" stroke="url(#h-border)" stroke-width="3.2" opacity="0.45"/>
+  <rect x="2" y="2" width="916" height="292" rx="16" fill="none" stroke="url(#h-border)" stroke-width="1.5"/>
+
+  <!-- Top Hyprland Waybar -->
+  <!-- Left pill: workspaces -->
+  <rect x="20" y="16" width="194" height="28" rx="14" fill="#0a1226" stroke="#6edcff" stroke-opacity="0.28" stroke-width="1"/>
+  <path d="M36 22.8 C36 22.8 31.8 27.6 31.8 30.6 C31.8 33.0 33.7 34.9 36 34.9 C38.3 34.9 40.2 33.0 40.2 30.6 C40.2 27.6 36 22.8 36 22.8 Z" fill="none" stroke="url(#h-ws-active)" stroke-width="1.7" stroke-linejoin="round"/>
+  <rect x="48" y="21" width="24" height="18" rx="9" fill="url(#h-ws-active)"/>
+  <text x="60" y="33.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#05101c">1</text>
+  <circle cx="84" cy="30" r="8.5" fill="#82c8ff" fill-opacity="0.14"/>
+  <text x="84" y="33.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#b7dcff">2</text>
+  <text x="103" y="33.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#7c9fc4">3</text>
+  <text x="120" y="33.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#7c9fc4">4</text>
+  <text x="134" y="33.5" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#466284">|</text>
+  <text x="145" y="33.5" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38e8ff">hyprland</text>
+
+  <!-- Center pill: live endpoints -->
+  <rect x="270" y="16" width="380" height="28" rx="14" fill="#0a1226" stroke="#6edcff" stroke-opacity="0.28" stroke-width="1"/>
+  <circle class="live-ring" cx="289" cy="30" r="3.6" fill="none" stroke="#34f5c5" stroke-width="1.2"/>
+  <circle class="live-dot" cx="289" cy="30" r="3.6" fill="#34f5c5" filter="url(#h-mint-glow)"/>
+  <text x="303" y="33.8" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="600"><tspan fill="#eaf4ff">gitea.shadowrend.com</tspan><tspan dx="7" fill="#56789c">·</tspan><tspan dx="7" fill="#34f5c5">codalume.com</tspan><tspan dx="7" fill="#56789c">·</tspan><tspan dx="7" fill="#38e8ff">waidrn.com</tspan></text>
+
+  <!-- Right pill: live CTA indicator -->
+  <rect x="738" y="16" width="162" height="28" rx="14" fill="#0c2235" stroke="#34f5c5" stroke-opacity="0.56" stroke-width="1.1"/>
+  <circle class="live-dot" cx="755" cy="30" r="3.4" fill="#34f5c5" filter="url(#h-mint-glow)"/>
+  <text x="767" y="33.8" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="700" fill="#eaf8ff" letter-spacing="0.4">LIVE TELEMETRY ↗</text>
+
+  <!-- Left Profile Column -->
+  <rect x="26" y="60" width="298" height="22" rx="11" fill="#0a1b2d" stroke="#34f5c5" stroke-opacity="0.40" stroke-width="1"/>
+  <circle class="live-dot" cx="40" cy="71" r="3" fill="#34f5c5"/>
+  <text x="51" y="74.5" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.3" font-weight="700" fill="#72ffdf" letter-spacing="0.3">SZCZECIN, POLAND · REMOTE PL / EU / GLOBAL</text>
+
+  <text x="26" y="120" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="url(#h-name-grad)" letter-spacing="-0.6">Maciej Mionskowski</text>
+
+  <text x="26" y="146" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.4" font-weight="600" fill="#38e8ff">AI Systems Operator · Agent Harness &amp; Distributed Infrastructure Architect</text>
+  <text x="26" y="167" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#b7dcff">Math PhD Candidate (University of Szczecin) · IJNT 2026 Author</text>
+
+  <text x="26" y="194" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.4" fill="#9bc0e6">Directing multi-agent fleets with deterministic compiler/test-oracle CI gates,</text>
+  <text x="26" y="211" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.4" fill="#9bc0e6">self-hosted Nomad/Consul/Vault HA clusters &amp; peer-reviewed number theory.</text>
+
+  <!-- Stack pills -->
+  <rect x="26" y="226" width="46" height="22" rx="6" fill="#0a1428" stroke="#38e8ff" stroke-opacity="0.42" stroke-width="1"/><text x="49.0" y="240.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#d9ecff">Rust</text><rect x="78" y="226" width="58" height="22" rx="6" fill="#0a1428" stroke="#ffd166" stroke-opacity="0.42" stroke-width="1"/><text x="107.0" y="240.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#d9ecff">Python</text><rect x="142" y="226" width="54" height="22" rx="6" fill="#0a1428" stroke="#c084fc" stroke-opacity="0.42" stroke-width="1"/><text x="169.0" y="240.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#d9ecff">C/C++</text><rect x="202" y="226" width="82" height="22" rx="6" fill="#0a1428" stroke="#60a5fa" stroke-opacity="0.42" stroke-width="1"/><text x="243.0" y="240.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#d9ecff">PostgreSQL</text><rect x="290" y="226" width="116" height="22" rx="6" fill="#0a1428" stroke="#34f5c5" stroke-opacity="0.42" stroke-width="1"/><text x="348.0" y="240.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#d9ecff">Nomad · Vault HA</text><rect x="412" y="226" width="116" height="22" rx="6" fill="#0a1428" stroke="#38e8ff" stroke-opacity="0.42" stroke-width="1"/><text x="470.0" y="240.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#d9ecff">CI Oracles · MCP</text>
+
+  <!-- Right kitty - fastfetch glass window -->
+  <rect x="550" y="56" width="350" height="196" rx="12" fill="#081022" fill-opacity="0.94" stroke="url(#h-sec-border)" stroke-width="1.2"/>
+  <path d="M550 68 Q550 56 562 56 L888 56 Q900 56 900 68 L900 81 L550 81 Z" fill="#ffffff" fill-opacity="0.035"/>
+  <line x1="550" y1="81" x2="900" y2="81" stroke="#8cd2ff" stroke-opacity="0.14" stroke-width="1"/>
+
+  <circle cx="566" cy="68.5" r="3.6" fill="#ff5f7e"/>
+  <circle cx="578" cy="68.5" r="3.6" fill="#ffd166"/>
+  <circle cx="590" cy="68.5" r="3.6" fill="#34f5c5"/>
+  <text x="603" y="72" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#cde4ff">kitty — fastfetch</text>
+  <text x="886" y="72" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#7aa4cc">zsh</text>
+
+  <!-- Prompt line -->
+  <text x="564" y="99" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#bedeff"><tspan fill="#34f5c5" font-weight="700">maciej</tspan><tspan fill="#7fa8d4">@</tspan><tspan fill="#38e8ff" font-weight="700">homelab</tspan><tspan dx="6" fill="#c084fc" font-weight="700">~</tspan><tspan dx="6" fill="#dcecff">$ fastfetch</tspan></text>
+
+  <!-- Arch x Hypr emblem -->
+  <g transform="translate(563, 114) scale(0.76)">
+    <path d="M32 6 C28 16 24 23 18 33 C13 42 9 49 6 56 C14 51 22 49 28 49 C26.8 45.2 27.6 40.5 32 38 C36.4 40.5 37.2 45.2 36 49 C42 49 50 51 58 56 C55 49 51 42 46 33 C40 23 36 16 32 6 Z" stroke="url(#h-border)" stroke-width="2.6" fill="#38e8ff" fill-opacity="0.10" filter="url(#h-arch-glow)" stroke-linejoin="round"/>
+    <circle cx="32" cy="27" r="3.4" fill="#72ffdf"/>
+  </g>
+  <text x="587" y="176" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" font-weight="700" fill="#38e8ff" letter-spacing="0.9">ARCH×HYPR</text>
+
+  <!-- Fastfetch key-value rows -->
+  <g font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8">
+    <text x="626" y="121" font-weight="700" fill="#38e8ff">fleet</text>
+    <text x="666" y="121" fill="#e4f0ff">up to 80 agents · 150B+ tok</text>
+
+    <text x="626" y="138" font-weight="700" fill="#38e8ff">forge</text>
+    <text x="666" y="138" fill="#e4f0ff">186 priv repos · 36,158 ev</text>
+
+    <text x="626" y="155" font-weight="700" fill="#38e8ff">infra</text>
+    <text x="666" y="155" fill="#e4f0ff">10–15 servers · Nomad/Vault</text>
+
+    <text x="626" y="172" font-weight="700" fill="#38e8ff">gates</text>
+    <text x="666" y="172" fill="#e4f0ff">CI Oracles · Review Councils</text>
+
+    <text x="626" y="189" font-weight="700" fill="#38e8ff">paper</text>
+    <text x="666" y="189" fill="#e4f0ff">IJNT 2026 (unassisted math)</text>
+
+    <text x="626" y="206" font-weight="700" fill="#38e8ff">live</text>
+    <text x="666" y="206" font-weight="700" fill="#34f5c5">gitea.shadowrend.com ↗</text>
+  </g>
+
+  <!-- Terminal bottom palette row -->
+  <line x1="564" y1="219" x2="886" y2="219" stroke="#82c8ff" stroke-opacity="0.14" stroke-width="1"/>
+  <rect x="566" y="228" width="10" height="10" rx="2.5" fill="#0f172a" stroke="#334155" stroke-opacity="0.45" stroke-width="0.8"/><rect x="581" y="228" width="10" height="10" rx="2.5" fill="#ff5f7e" stroke="#ff5f7e" stroke-opacity="0.45" stroke-width="0.8"/><rect x="596" y="228" width="10" height="10" rx="2.5" fill="#34f5c5" stroke="#34f5c5" stroke-opacity="0.45" stroke-width="0.8"/><rect x="611" y="228" width="10" height="10" rx="2.5" fill="#ffd166" stroke="#ffd166" stroke-opacity="0.45" stroke-width="0.8"/><rect x="626" y="228" width="10" height="10" rx="2.5" fill="#38e8ff" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="0.8"/><rect x="641" y="228" width="10" height="10" rx="2.5" fill="#c084fc" stroke="#c084fc" stroke-opacity="0.45" stroke-width="0.8"/><rect x="656" y="228" width="10" height="10" rx="2.5" fill="#60a5fa" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="0.8"/><rect x="671" y="228" width="10" height="10" rx="2.5" fill="#f1f5f9" stroke="#f1f5f9" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="886" y="236.5" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#89b0d8">6+ systems · HA</text>
+
+  <!-- Bottom footer strip -->
+  <line x1="22" y1="264" x2="898" y2="264" stroke="#7dd3fc" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="26" y="280.5" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" fill="#739ac2">PRIVATE FORGE AGGREGATES ONLY · ZERO REPO NAMES EXPOSED · CLICK TO INSPECT LIVE</text>
+  <text x="894" y="280.5" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="600" fill="#72ffdf">latest event: 2026-12-15</text>
+</svg>

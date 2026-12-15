@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 62" width="920" height="62" role="img" aria-label="Open Full Interactive Live Telemetry at gitea.shadowrend.com">
+  <title>Open Full Interactive Live Telemetry -&gt; gitea.shadowrend.com</title>
+  <defs>
+    <linearGradient id="c-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="50%" stop-color="#34f5c5"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="c-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071326"/>
+      <stop offset="50%" stop-color="#091a30"/>
+      <stop offset="100%" stop-color="#11102a"/>
+    </linearGradient>
+    <linearGradient id="c-scan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34f5c5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38e8ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c-clip">
+      <rect x="2" y="2" width="916" height="58" rx="13"/>
+    </clipPath>
+    <filter id="c-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .c-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cPulse 2.2s ease-in-out infinite;
+    }
+    .c-scan {
+      animation: cSweep 5.5s linear infinite;
+    }
+    @keyframes cPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.84); }
+    }
+    @keyframes cSweep {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1020px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .c-dot, .c-scan { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#c-clip)">
+    <rect x="2" y="2" width="916" height="58" fill="url(#c-bg)"/>
+    <rect class="c-scan" x="0" y="2" width="200" height="58" fill="url(#c-scan)"/>
+  </g>
+  <rect x="2" y="2" width="916" height="58" rx="13" fill="none" stroke="url(#c-border)" stroke-width="1.5"/>
+
+  <circle class="c-dot" cx="30" cy="31" r="4.5" fill="#34f5c5" filter="url(#c-glow)"/>
+  <text x="48" y="35.5" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f4f9ff">Open Full Interactive Live Telemetry<tspan dx="12" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#34f5c5">→</tspan><tspan dx="12" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#38e8ff">gitea.shadowrend.com</tspan></text>
+
+  <rect x="698" y="17" width="202" height="28" rx="14" fill="#0c263a" stroke="#34f5c5" stroke-opacity="0.58" stroke-width="1"/>
+  <text x="799" y="34.5" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="700" fill="#72ffdf">36,158 LIVE EVENTS ↗</text>
+</svg>
