@@ -1,25 +1,25 @@
 <div align="center">
 
 <a href="https://gitea.shadowrend.com" title="Open Live Private Forge Telemetry on gitea.shadowrend.com">
-  <img src="./assets/hero.svg" alt="Maciej Mionskowski — AI Systems Operator, Agent Harness &amp; Distributed Infrastructure Architect, Math PhD Candidate (Szczecin, Poland · 100% Remote PL/EU/Global, Any Timezone) · 36,165 live private forge events across 186 repos (6.17 GB) · 150B+ tokens orchestrated · 10-15 server Nomad/Consul/Vault/Patroni HA cluster · gitea.shadowrend.com" width="100%" />
+  <img src="./assets/hero.svg" alt="Maciej Mionskowski — AI Systems Operator, Agent Harness &amp; Distributed Infrastructure Architect, Math PhD Candidate (Szczecin, Poland · 100% Remote PL/EU/Global, Any Timezone) · 36,175 live private forge events across 186 repos (6.17 GB) · 150B+ tokens orchestrated · 10-15 server Nomad/Consul/Vault/Patroni HA cluster · gitea.shadowrend.com" width="100%" />
 </a>
 
 <br/>
 
 <a href="https://gitea.shadowrend.com" title="Open Full Interactive Live Telemetry -> gitea.shadowrend.com">
-  <img src="./assets/cta.svg" alt="Open Full Interactive Live Telemetry -&gt; gitea.shadowrend.com — 36,165 canonical events, 186 private repos (6.17 GB), 1,181 PRs (986 merged), 15,533 pushes, live 26-week heatmap" width="100%" />
+  <img src="./assets/cta.svg" alt="Open Full Interactive Live Telemetry -&gt; gitea.shadowrend.com — 36,175 canonical events, 186 private repos (6.17 GB), 1,181 PRs (986 merged), 15,541 pushes, live 26-week heatmap" width="100%" />
 </a>
 
 <br/>
 
 <a href="https://gitea.shadowrend.com" title="Inspect Live Private Gitea Telemetry & Contribution Heatmap">
-  <img src="./assets/telemetry.svg" alt="Live Private Gitea Telemetry (gitea.shadowrend.com, latest event 2026-12-15): 36,165 canonical events, 186 private repos (6.17 GB), 1,181 PRs (986 merged), 15,533 git pushes, 14,826 review comments, 975 issues (764 closed), 756 tags, 149 human/agent contributors, 3,318 events/30d, peak 6,255/day; languages: Rust 75 (40.3%), Markdown 70 (37.6%), Shell 12 (6.5%), HCL 5 (2.7%), Python 5 (2.7%), Other 19 (10.2%); 150B+ tokens orchestrated (up to 80 parallel agents); 10-15 server Nomad/Consul/Vault/Patroni HA cluster" width="100%" />
+  <img src="./assets/telemetry.svg" alt="Live Private Gitea Telemetry (gitea.shadowrend.com, latest event 2026-12-16): 36,175 canonical events, 186 private repos (6.17 GB), 1,181 PRs (986 merged), 15,541 git pushes, 14,828 review comments, 975 issues (764 closed), 756 tags, 149 human/agent contributors, 3,219 events/30d, peak 6,255/day; languages: Rust 75 (40.3%), Markdown 70 (37.6%), Shell 12 (6.5%), HCL 5 (2.7%), Python 5 (2.7%), Other 19 (10.2%); 150B+ tokens orchestrated (up to 80 parallel agents); 10-15 server Nomad/Consul/Vault/Patroni HA cluster" width="100%" />
 </a>
 
 <br/>
 
 <a href="https://codalume.com" title="Explore Architecture Dossiers, Live Systems & Published Post-Mortems on codalume.com">
-  <img src="./assets/systems.svg" alt="Verified Public Proof Points: gitea.shadowrend.com Live Private Forge Telemetry (36,165 events, 186 repos), codalume.com Portfolio &amp; Incident Post-Mortems, waidrn.com Live Rust+PostgreSQL Product v5.4, IJNT 2026 Peer-Reviewed Paper DOI 10.1142/S1793042126500909, CodeWhale OSS Merged PRs #4928 &amp; #5591, QuantaBull FZCO Quantitative Research Contract &amp; OOS Risk Harness" width="100%" />
+  <img src="./assets/systems.svg" alt="Verified Public Proof Points: gitea.shadowrend.com Live Private Forge Telemetry (36,175 events, 186 repos), codalume.com Portfolio &amp; Incident Post-Mortems, waidrn.com Live Rust+PostgreSQL Product v5.4, IJNT 2026 Peer-Reviewed Paper DOI 10.1142/S1793042126500909, CodeWhale OSS Merged PRs #4928 &amp; #5591, QuantaBull FZCO Quantitative Research Contract &amp; OOS Risk Harness" width="100%" />
 </a>
 
 </div>
@@ -34,10 +34,10 @@
 
 | Metric | Live Aggregate Value | Breakdown / Scope |
 | :--- | :--- | :--- |
-| **Canonical Forge Events** | **`36,165`** | Since `2026-06` · latest event `2026-12-15` · `3,318` in last 30d · peak `6,255`/day (`138` active days) |
+| **Canonical Forge Events** | **`36,175`** | Since `2026-06` · latest event `2026-12-16` · `3,219` in last 30d · peak `6,255`/day (`139` active days) |
 | **Private Repositories & Size** | **`186` repos · `6.17 GB`** | `186` private (`23` archived) · zero private repo names or source code exposed |
-| **Pull Requests & Reviews** | **`1,181` PRs · `14,826` comments** | `986` merged (`83%`) · `13,244` PR + `1,582` issue comments · AI review council & CI gated |
-| **Git Pushes, Issues & Tags** | **`15,533` pushes · `975` issues · `756` tags** | All branches · `149` human/agent contributors · `764` issues closed (`78%`) |
+| **Pull Requests & Reviews** | **`1,181` PRs · `14,828` comments** | `986` merged (`83%`) · `13,244` PR + `1,584` issue comments · AI review council & CI gated |
+| **Git Pushes, Issues & Tags** | **`15,541` pushes · `975` issues · `756` tags** | All branches · `149` human/agent contributors · `764` issues closed (`78%`) |
 | **Primary Language Mix** | **Rust** 75 (40.3%) · **Markdown** 70 (37.6%) · **Shell** 12 (6.5%) · **HCL** 5 (2.7%) · **Python** 5 (2.7%) · **Other** 19 (10.2%) | Aggregate repository primary-language counts across `186` private repositories |
 | **AI Fleet & Harness Scale** | **`150B+` tokens orchestrated** | Fleets of up to `80` parallel agents across `6` projects · deterministic compiler/test-oracle CI gates & supervision protocols |
 | **Production HA Infrastructure** | **`10–15` bare-metal & VPS servers** | HashiCorp **Nomad**, **Consul**, **Vault HA** (3-voter Raft quorum, PKI/mTLS), **6 Patroni PostgreSQL** HA clusters, Traefik, WireGuard/NetBird, Borg encrypted backups, Prometheus/Grafana |
