@@ -1,6 +1,6 @@
 {
   "heatmap": {
-    "active_days": 143,
+    "active_days": 144,
     "daily": {
       "2026-06-19": 33,
       "2026-06-20": 40,
@@ -144,12 +144,13 @@
       "2026-12-17": 51,
       "2026-12-18": 212,
       "2026-12-19": 42,
-      "2026-12-20": 33
+      "2026-12-20": 69,
+      "2026-12-21": 12
     },
-    "events_30d": 3173,
+    "events_30d": 3041,
     "first_event_date": "2026-06-19",
-    "latest_event_date": "2026-12-20",
-    "max_day": "2026-12-20",
+    "latest_event_date": "2026-12-21",
+    "max_day": "2026-12-21",
     "peak_day_events": 6255
   },
   "languages": {
@@ -162,17 +163,17 @@
   },
   "metrics": {
     "accounts_total": 152,
-    "all_time_events": 36519,
-    "comments_issue": 1593,
-    "comments_pr": 13378,
-    "comments_total": 14971,
-    "contributions_12m": 36519,
+    "all_time_events": 36567,
+    "comments_issue": 1595,
+    "comments_pr": 13382,
+    "comments_total": 14977,
+    "contributions_12m": 36567,
     "contributors_total": 149,
     "issues_closed": 764,
     "issues_total": 975,
     "prs_merged": 990,
     "prs_total": 1186,
-    "pushes_total": 15716,
+    "pushes_total": 15758,
     "repos_archived": 23,
     "repos_private": 193,
     "repos_total": 193,
@@ -180,5 +181,5 @@
   },
   "schema_version": 1,
   "source": "https://gitea.shadowrend.com",
-  "total_size_gb": 6.24
+  "total_size_gb": 6.44
 }
