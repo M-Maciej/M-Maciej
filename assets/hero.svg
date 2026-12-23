@@ -177,7 +177,7 @@
     <text x="666" y="121" fill="#e4f0ff">up to 80 agents · 150B+ tok</text>
 
     <text x="626" y="138" font-weight="700" fill="#38e8ff">forge</text>
-    <text x="666" y="138" fill="#e4f0ff">193 priv repos · 36,570 ev</text>
+    <text x="666" y="138" fill="#e4f0ff">193 priv repos · 36,582 ev</text>
 
     <text x="626" y="155" font-weight="700" fill="#38e8ff">infra</text>
     <text x="666" y="155" fill="#e4f0ff">10–15 servers · Nomad/Vault</text>
@@ -200,5 +200,5 @@
   <!-- Bottom footer strip -->
   <line x1="22" y1="264" x2="898" y2="264" stroke="#7dd3fc" stroke-opacity="0.12" stroke-width="1"/>
   <text x="26" y="280.5" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" fill="#739ac2">PRIVATE FORGE AGGREGATES ONLY · ZERO REPO NAMES EXPOSED · CLICK TO INSPECT LIVE</text>
-  <text x="894" y="280.5" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="600" fill="#72ffdf">latest event: 2026-12-22</text>
+  <text x="894" y="280.5" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="600" fill="#72ffdf">latest event: 2026-12-23</text>
 </svg>
